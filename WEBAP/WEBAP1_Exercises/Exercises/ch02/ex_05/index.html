@@ -1,17 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <title>A1 – Task 5</title>
     <link rel="stylesheet" href="css/style.css">
     <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <script>
-        $(document).ready(function()
-        {
-            // TODO: click on a link in #nav: do not follow the link, load its href into #website
+        $(document).ready(function () {
+            $("#nav a").click(e)
+            {
+                e.preventDefault();
+                let url = $(this).attr("href");
+                $("#wesite").load(url);
+            };
         });
     </script>
 </head>
+
 <body>
     <div id="nav">
         <ul>
@@ -22,4 +28,5 @@
     </div>
     <div id="website"></div>
 </body>
+
 </html>
