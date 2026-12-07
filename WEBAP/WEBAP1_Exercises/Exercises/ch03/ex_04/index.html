@@ -9,11 +9,16 @@
         $(document).ready(function()
         {
             // TODO: #load: load getClassList.php into #list
+            $("#button").click(function(){
+              $("#classes").load("getClassList.php");
+
+            });
         });
     </script>
 </head>
 <body>
-    <button id="load">Load classes</button>
-    <ul id="list"></ul>
+    <button id="button">Load classes</button>
+    <ul id=""></ul>
 </body>
 </html>
+
